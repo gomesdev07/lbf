@@ -1,0 +1,12 @@
+[build]
+  command = "bun run build"
+  publish = ".output/public"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# SPA fallback: rotas do TanStack Router funcionam em links diretos/refresh.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
